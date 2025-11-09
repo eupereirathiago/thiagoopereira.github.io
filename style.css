@@ -1,281 +1,454 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+
 *{
     margin: 0;
     padding: 0;
     border-style: none;
     box-sizing: border-box;
     list-style: none;
+    text-decoration: none;
+    
 }
 
-html{
-    padding: 0;
-    margin: 0;
-
-    width: 100vw;
-    height: 100vh;
-;}
-
-
-body{
-    width: 100vw;
-    height: 100vh;
-
+html, body{
+    height: 100%;
+    width: 100%;
     color: #000000;
     font-family: 'Roboto', sans-serif;
+}
 
-    #cabecalho nav{
-     background-color: #1A1A1A;
-     height: 40px;
-     width: 100vw;
-     display: block;
-     position: fixed;
-     top: 0;
+#cabecalho nav{
+    background-color: #000000;
+    height: 4rem;
+    width: 100%;
+    display: block;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+#cabecalho nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    gap: 30px;
+}
+
+#cabecalho nav ul li{
+    padding: 5px;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+#cabecalho nav ul li a{
+    color: aliceblue;
+    text-decoration: none;
+    outline: none;
+}
+
+#cabecalho nav ul li a:hover{
+    color: #592291;
+    cursor: pointer;
+}
+
+
+#eu{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #37105F;
+    padding-top: 4rem;
+}
+
+#eu div img{
+    max-width: 370px; 
+    width: 95%;
+    border: solid #1e0735 5px;
+    border-radius: 50%;
+    margin: 0 auto 10px auto; 
+    margin-bottom: 3rem;
+    display: block;
+}
+
+#eu div img:hover{
+    border:solid #592291 7px;
+}
+
+#eu h1{
+    color: aliceblue;
+    font-size: 60px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#eu h3{
+    font-size: 18px;
+    color: aliceblue;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+
+#sobre{
+    width: 100%;
+    height: 100vh;
+    background-color:#1A1A1A;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#sobre h1{
+    color:#592291;
+    text-transform: uppercase;
+    margin-top: 50px;
+}
+
+#sobre .texto{
+    padding: 26px;
+    margin: 30px auto;
+    width: 80%;
+    max-width: 800px;
+    color: aliceblue;
+    font-size: 20px;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+#hobbies{
+    height: 100vh;
+    width: 100%;
+    background-color:#FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#hobbies .titu{
+    text-transform: uppercase;
+    color: #230a3d;
+    margin-bottom: 30px;
+}
+
+#hobbies .hContainer{
+    height: auto;
+    width: 90%;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#hobbies .hContainer .cards{
+    background-color: #37105F;
+    margin: 15px;
+    width: 280px;
+    height: 300px;
+    text-align: center;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+#hobbies .hContainer .cards div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 100%;
+}
+
+#hobbies .hContainer .cards div h1{
+    color: aliceblue;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#hobbies .hContainer .cards div p{
+    font-size: 20px;
+    width: 100%;
+    color: aliceblue;
+    flex-grow: 1;
+}
+
+#hobbies .hContainer .cards:hover{
+    background-color: #230a3d;
+    cursor: pointer;
+}
+
+#projetos{
+    height: 100vh; 
+    width: 100%;
+    background-color: #1A1A1A;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#projetos h1{
+    color:#592291;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+#projetos p{
+    color: aliceblue;
+}
+
+#projetos .conteinerProjetos{
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-y: auto;
+}
+
+#projetos .conteinerProjetos span{
+    background-color: #37105F;
+    border-radius: 10px;
+    width: 300px;
+    color: aliceblue;
+    font-size: 20px;
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+#projetos .conteinerProjetos span img{
+    width: 90%;
+    border-radius: 10px;
+    margin-top: 1.4rem;
+}
+
+#projetos .conteinerProjetos span .descricao{
+    margin: 1rem;
+    text-align: center;
+}
+
+#projetos .conteinerProjetos span .descricao h2{
+    font-size: 1.3rem;
+}
+
+#projetos .conteinerProjetos span .descricao p{
+    font-size: 0.8rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    text-transform: initial;
+}
+
+#contato{
+    height: 100vh;
+    width: 100%;
+    background-color: #131217;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#contato .contatoCont{
+    width: 90%;
+    max-width: 800px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#contato .contatoCont h1{
+    margin-bottom: 30px;
+    color: #592291;
+    text-align: center;
+}
+
+#contato .contatoCont .btn{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+#contato .contatoCont .btn button{
+    width: 150px;
+    height: 45px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    background-color: #37105F;
+    color: aliceblue;
+    margin: 10px;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+#contato .contatoCont .btn button a{
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: 700;
+    display: block;
+    line-height: 45px;
+}
+
+#contato .contatoCont .btn button:hover{
+    background-color: #230a3d;
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 768px) {
     
-     
+    #cabecalho nav ul li a{
+        height: 1rem;
+        font-size: 16px;
+        display: inline-block;
+    }
 
-     
-        ul{
-           display: flex;
-           justify-content: center;
-           align-items: center;
-           text-align: center;
-           height: 100%;
-           
+    #eu div img{
+        max-width: 200px;
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
 
-           li{
-                padding: 5px;
-                margin-right: 50px;
-                font-size: 20px;
-                text-transform: uppercase;
-                font-weight: 700;
+    }
+    
+    #eu h1{
+        font-size: 24px;
+    }
+    
+    #eu h3{
+        font-size: 16px;
+    }
 
-            };
-        };
+    #sobre .texto{
+        width: 90%;
+        font-size: 18px;
+    }
 
-        ul li a{
-            color: aliceblue;
-            text-decoration: none;
-            outline: none;
-        };
-        a:hover{
-            color: #592291;
-            cursor: pointer;
-        }
+    #hobbies .hContainer .cards{
+        width: 45%;
+        margin: 10px; 
+    }
 
-        
-    };
+    #projetos .conteinerProjetos span{
+        width: 45%;
+        margin: 1rem 0.5rem;
+    }
+}
 
+@media screen and (max-width: 576px) {
+    
+    #cabecalho nav{
+        height: auto;
+        padding: 10px 0;
+        display: flex;
+    }
+    
+    #cabecalho nav ul{
+        flex-direction: row;
+        gap: 12px;
+    }
+    
+    #cabecalho nav ul li{
+        margin: 5px 0;
+        padding: 0;
+        font-size: 0.5rem;
+    }
+    
     #eu{
-        width: 100vw;
-        height: 100vh;
-
-
+        padding-top: 6rem;
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        align-content: center;
+        text-align: center;
+    }
 
+    #eu div img{
+        max-width:100%;
+        width: 80%;
+    }
 
-        background-color: #37105F;
-
-        div img{
-            width: 40%;
-            border: solid #1e0735 5px;
-            border-radius: 50%;
-
-            margin-left: 200px;
-            margin-bottom: 10px
-        };
-
-        img:hover{
-            border:solid #592291 7px;
-        }
-        h1{
-            color: aliceblue;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 15px;
-        };
-
-        h3{
-        
-            font-size: 15px;
-        };
-    };
+    #eu h1{
+        font-size: 30px;
+    }
 
     #sobre{
-        
-        background-color:#1A1A1A;
-
-
-
-        
-        width: 100vw;
-        height: 100vh;
-
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-
-        h1{
-            color:#592291;
-            text-transform: uppercase;
-
-            margin-top: 50px;
-        };
-
-        .texto{
-
-            padding: 26px;
-
-            margin: 50px auto;
-
-            width: 60%;
-
-            color: aliceblue;
-
-            font-size: 27px;
-            letter-spacing: 1px;
-            line-height: 28px;
-            text-align: center;
-        };
-
-    };
-
+        height: 100%;
+        padding: 10px 0;
+    }
+    #sobre .texto{
+        width: 95%;
+        font-size: 16px;
+    }
     #hobbies{
-        width: 100vw;
-        height: 100vh;
+        height: auto;
+        padding: 10px 0;
+        margin: 10px 0;
+    }
+    #hobbies .titu{
+        font-size: 24px;
+        margin-bottom: 0;
+    }
 
-        background-color:#FFFFFF;
+    #hobbies .hContainer {
+        width: 100%;
+        height: auto;
+        padding: 4px;
+    }
 
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
+    #hobbies .hContainer .cards{
+        width: 450px; 
+        height: auto;
+        margin: 10px 0;
 
-        .titu{
+    }
+    #hobbies .hContainer .cards div p{
+        font-size: 100%;
+    }
 
-            text-transform: uppercase;
-            color: #230a3d;
-            margin-bottom: 20px;
-        };
-
-        .hContainer{
-
-            height: 55%;
-            width: 80%;
-
-
-            display: flex;
-
-            align-items: center;
-            justify-content: center;
-
-
-
-            
-
-            .cards{
-                background-color:  #37105F;
-                margin-right: 20px;
-
-                width: 250px;
-                height: 300px;
-
-               
-
-        
-                text-align: center;
-
-                border-radius: 20px;
-
-                div{
-                    display: flex;
-                    flex-direction: column;
-                    justify-content: center;
-                    align-items: center;
-                    padding: 20px;
-                    
-                    h1{
-                        color: aliceblue;
-                        margin-top: 10px;
-                        margin-bottom: 10px;
-                    }
-                    p{
-                     font-size: 17px;
-                     width: 100%;
-
-                     color: aliceblue;
-                     display: flex;
-                     flex: 1;
-
-
-                     
-                    };
-                }
-                
-            };
-            .cards:hover{
-                    background-color: #230a3d;
-                    cursor: pointer;
-            }
-        };
-       
-    };
-
-        #contato{
-            
-
-            background-color: #131217;
-            color: aliceblue;
-
-            width: 100vw;
-            height: 100vh;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            .contatoCont{
+    #projetos .conteinerProjetos{
+        height: auto;
+    }
     
-                width: 80%;
-                height: 80%;
-
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                justify-content: center;
-
-                h1{
-                    margin-bottom: 30px;
-                }
-
-
-                .btn{
-                    width: 70%;
-
-                    display: flex;
-                    justify-content: center;
-                    padding: 30px;
-
-                    button{
-                        width: 140px;
-                        height: 40px;
-                        border-radius: 10px;
-                        text-transform: uppercase;
-                        background-color: #37105F;
-                        color: aliceblue;
-                        margin-right: 20px;
-                    };
-                    button:hover{
-                        background-color: #230a3d;
-                        cursor: pointer;
-                    }
-                };
-
-            };
-        };
-};
-
+    #projetos .conteinerProjetos span{
+        width: 90%;
+        margin: 15px auto;
+    }
+    #contato .contatoCont h1{
+        font-size: 24px;
+        text-align: center;
+    }
+    
+    #contato .contatoCont .btn{
+        flex-direction: column;
+    }
+    
+    #contato .contatoCont .btn button{
+        width: 80%;
+        margin: 10px auto;
+    }
+}
